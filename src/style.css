@@ -150,3 +150,11 @@ body:not(.full) .explore { top: 66px; }
 body.full .chips { left: 26px; right: auto; top: 26px; }
 body.exploring .chips { display: none; }
 @media (max-width: 760px) { body.full .explore { top: 70px; } }
+
+/* credit overlay, always visible inside the animation */
+.made { position: absolute; left: 0; right: 0; top: 3px; text-align: center; font-family: "JetBrains Mono", monospace; font-size: 11px; letter-spacing: 0.4px; color: rgba(255,255,255,0.7); pointer-events: none; z-index: 6; }
+.made b { color: var(--rose); font-weight: 700; }
+@media (max-width: 760px) {
+  .controls { top: 70px; left: 12px; right: 12px; flex-wrap: wrap; justify-content: center; }
+  .chips { top: 22px; }
+}

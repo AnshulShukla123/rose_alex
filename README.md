@@ -103,7 +103,9 @@ If you make something with this, tag us on Instagram [@codesmash.rohit](https://
 - Website: [codesmash.in](https://codesmash.in)
 - GitHub: [@RohitN22595](https://github.com/RohitN22595)
 
-Made with ❤️ by **Rohit · CodeSmash**
+Made with ❤️ by **Anshul**, for **Alex**
+
+Original project by **Rohit · CodeSmash**
 
 ## 📄 License
 
